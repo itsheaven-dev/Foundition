@@ -20,7 +20,7 @@
 
 Landing page for a charity fund that collects donations. Laid out for desktop, laptop, tablet and phone.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 

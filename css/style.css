@@ -13,15 +13,15 @@ body {
     padding: 0 88px;
     display: flex;
     justify-content: space-between;
-    align-items: center; /* Центрируем элементы вертикально */
+    align-items: center; /* Center items vertically */
     padding-top: 35px;
     padding-bottom: 35px;
     margin: auto;
 }
 
 .header_box {
-    display: flex; /* Делаем элементы в каждом блоке горизонтальными */
-    align-items: center; /* Центрируем их вертикально */
+    display: flex; /* Lay out items in each block horizontally */
+    align-items: center; /* Center them vertically */
 }
 
 .header_link {
@@ -244,8 +244,8 @@ body {
     border-radius: 0px 64px;
 }
 
-/** Процесс оптимизации на ноутбук , планшет , телефон **/
-/* 1 пункт -- ноутбуки */
+/** Responsive styles for laptop, tablet, phone **/
+/* 1 -- laptops */
 @media (max-width: 1366px) {
     .header {
         max-width: 1366px;
@@ -449,7 +449,7 @@ body {
     }
 }
 .responsive-image {
-    display: none; /* Скрываем изображение по умолчанию */
+    display: none; /* Hide the image by default */
 }
 
 @media (max-width: 600px) {
@@ -459,7 +459,7 @@ body {
         display: flex;
     }
     .responsive-image {
-        display: flex; /* Показываем изображение на экранах от 600px */
+        display: flex; /* Show the image on screens 600px and wider */
     }
 }
 
